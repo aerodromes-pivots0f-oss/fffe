@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b12">
+    <title>XEVORA AI</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <aside class="sidebar">
+            <div class="logo">XEVORA<span> AI</span></div>
+
+            <button class="new-chat" id="newChat">
+                + Nouvelle conversation
+            </button>
+
+            <div class="side-title">HISTORIQUE</div>
+            <div id="history" class="history"></div>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">X</div>
+                    <div>
+                        <strong>XEVORA AI</strong>
+                        <small>Assistant intelligent</small>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <button id="menuButton" class="menu-button">☰</button>
+                <div class="top-title">XEVORA AI</div>
+                <div class="online"><span></span> En ligne</div>
+            </header>
+
+            <section class="chat-area" id="chatArea">
+                <div class="welcome" id="welcome">
+                    <div class="welcome-logo">X</div>
+                    <h1>Bienvenue sur <span>XEVORA AI</span></h1>
+                    <p>Ton assistant intelligent est prêt à t'aider.</p>
+
+                    <div class="suggestions">
+                        <button class="suggestion">Créer un jeu Roblox</button>
+                        <button class="suggestion">Écrire un script Lua</button>
+                        <button class="suggestion">M'aider à coder</button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="composer">
+                <form id="chatForm">
+                    <textarea
+                        id="messageInput"
+                        placeholder="Écris ton message à XEVORA..."
+                        rows="1"
+                    ></textarea>
+                    <button type="submit" id="sendButton">➤</button>
+                </form>
+                <p class="disclaimer">
+                    XEVORA AI peut faire des erreurs. Vérifie les réponses importantes.
+                </p>
+            </footer>
+        </main>
+
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
